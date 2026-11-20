@@ -20,21 +20,22 @@ const PRODUCTS = {
 
   picanhas: [
     { slug: "selecao-contato",    name: "PICANHA SELEÇÃO CONTATO",              origin: "Nacional",   storage: "Resfriada", price: "99,90",  unit: "kg",   soldOut: true },
-    { slug: "frigol-chef",        name: "PICANHA FRIGOL CHEF",                  origin: "Nacional",   storage: "Resfriada", price: "109,90", unit: "kg" },
+    { slug: "frigol-chef",        name: "PICANHA FRIGOL CHEF",                  origin: "Nacional",   storage: "Resfriada", price: "109,90", unit: "kg",   soldOut: true },
     { slug: "frialto",            name: "PICANHA FRIALTO",                      origin: "Nacional",   storage: "Resfriada", price: "110,90", unit: "kg" },
-    { slug: "frical",             name: "PICANHA FRICAL PREMIUM",               origin: "Nacional",   storage: "Resfriada", price: "134,90", unit: "kg" },
+    { slug: "frical",             name: "PICANHA FRICAL PREMIUM",               origin: "Nacional",   storage: "Resfriada", price: "134,90", unit: "kg",   soldOut: true },
     { slug: "pul",                name: "PICANHA PUL",                          origin: "Nacional",   storage: "Resfriada", price: "112,90", unit: "kg",   soldOut: true },
     { slug: "prime",              name: "PICANHA PRIME",                        origin: "Nacional",   storage: "Resfriada", price: "137,90", unit: "kg",   soldOut: true },
+    { slug: "premium",            name: "PICANHA PREMIUM",                      origin: "Nacional",   storage: "Resfriada", price: "137,90", unit: "kg" },
     { slug: "chef",               name: "PICANHA CHEF",                         origin: "Nacional",   storage: "Resfriada", price: "122,90", unit: "kg" },
     { slug: "estancia-92",        name: "PICANHA ESTÂNCIA 92",                  origin: "Nacional",   storage: "Resfriada", price: "144,90", unit: "kg" },
     { slug: "bassi",              name: "PICANHA BASSI",                        origin: "Nacional",   storage: "Resfriada", price: "144,90", unit: "kg",   soldOut: true },
-    { slug: "frigol",             name: "PICANHA FRIGOL",                       origin: "Nacional",   storage: "Resfriada", price: "107,90", unit: "kg",   soldOut: true },
+    { slug: "frigol",             name: "PICANHA FRIGOL",                       origin: "Nacional",   storage: "Resfriada", price: "109,90", unit: "kg" },
     { slug: "itacarne",           name: "PICANHA ITACARNE",                     origin: "Nacional",   storage: "Resfriada", price: "122,90", unit: "kg",   soldOut: true },
     { slug: "brasa",              name: "PICANHA BRASA",                        origin: "Nacional",   storage: "Resfriada", price: "119,90", unit: "kg",   soldOut: true },
     { slug: "dimeza",             name: "PICANHA DIMEZA",                       origin: "Nacional",   storage: "Resfriada", price: "117,90", unit: "kg",   soldOut: true },
-    { slug: "fire",               name: "PICANHA FIRE",                         origin: "Nacional",   storage: "Resfriada", price: "122,90", unit: "kg",   soldOut: true },
-    { slug: "baby-novilho",       name: "PICANHA BABY NOVILHO",                 origin: "Nacional",   storage: "Resfriada", price: "119,90", unit: "kg",   soldOut: true },
-    { slug: "diprima",            name: "PICANHA DIPRIMA",                      origin: "Nacional",   storage: "Resfriada", price: "119,90", unit: "kg" },
+    { slug: "fire",               name: "PICANHA FIRE",                         origin: "Nacional",   storage: "Resfriada", price: "122,90", unit: "kg" },
+    { slug: "baby-novilho",       name: "PICANHA BABY NOVILHO",                 origin: "Nacional",   storage: "Resfriada", price: "144,90", unit: "kg",   soldOut: true },
+    { slug: "diprima",            name: "PICANHA DIPRIMA",                      origin: "Nacional",   storage: "Resfriada", price: "119,90", unit: "kg",   soldOut: true },
     { slug: "guarani",            name: "PICANHA GUARANI",                      origin: "Paraguaia",  storage: "Resfriada", price: "124,90", unit: "kg",   soldOut: true },
     { slug: "cabana-las-lilas",   name: "PICANHA CABAÑA LAS LILAS",             origin: "Uruguaia",   storage: "Congelada", price: "132,90", unit: "kg",   soldOut: true },
     { slug: "tacuarembo",         name: "PICANHA TACUAREMBÓ",                   origin: "Uruguaia",   storage: "Congelada", price: "129,90", unit: "kg" },
@@ -46,11 +47,11 @@ const PRODUCTS = {
 
   bovinos: [
     { slug: "chorizo-estancia-92",    name: "CHORIZO ESTÂNCIA 92",                      price: "79,90", unit: "kg" },
-    { slug: "fraldinha-extra-grill",  name: "FRALDINHA EXTRA GRILL",                    price: "59,90", unit: "kg" },
+    { slug: "fraldinha-extra-grill",  name: "FRALDINHA EXTRA GRILL",                    price: "59,90", unit: "kg",   soldOut: true },
     { slug: "fraldinha-fire",         name: "FRALDINHA FIRE",                           price: "59,90", unit: "kg" }, 
     { slug: "ancho-grill",            name: "ANCHO GRILL",                              price: "72,90", unit: "kg" },
-    { slug: "ancho-frical",           name: "ANCHO PREMIUM FRICAL",                     price: "67,90", unit: "kg" },
-    { slug: "contra-file-cara-branca",name: "CONTRA FILÉ CARA BRANCA",                  price: "69,90", unit: "kg" },
+    { slug: "ancho-frical",           name: "ANCHO PREMIUM FRICAL",                     price: "67,90", unit: "kg",   soldOut: true },
+    { slug: "contra-file-cara-branca",name: "CONTRA FILÉ CARA BRANCA",                  price: "69,90", unit: "kg",   soldOut: true },
     { slug: "contra-file-chef",       name: "CONTRA FILÉ CHEF",                         price: "66,90", unit: "kg",   soldOut: true },
     { slug: "bananinha",              name: "BANANINHA",                                price: "62,90", unit: "kg" },
     { slug: "capa-file-bassi",        name: "CAPA DE FILÉ BASSI",                       price: "45,90", unit: "kg",   soldOut: true },
@@ -71,7 +72,7 @@ const PRODUCTS = {
   ],
 
   suinos: [
-    { slug: "picanha-suina-defumada",  name: "PICANHA SUÍNA DEFUMADA",                price: "39,90", unit: "kg" },
+    { slug: "picanha-suina-defumada",  name: "PICANHA SUÍNA DEFUMADA",                price: "42,90", unit: "kg" },
     { slug: "picanha-suina-temperada", name: "PICANHA SUÍNA TEMPERADA",               price: "39,90", unit: "kg" },
     { slug: "alcatra-suina-temperada", name: "ALCATRA SUÍNA TEMPERADA",               price: "34,90", unit: "kg" },
     { slug: "costelinha-bbq",          name: "COSTELINHA AO MOLHO BBQ - 500g",        price: "49,90" },
@@ -108,9 +109,9 @@ const PRODUCTS = {
 
     { slug: "coxinha-mostarda-mel",   name: "COXINHA NA MOSTARDA E MEL - 1KG",           price: "22,90" },
     { slug: "sobrecoxa-marinada",     name: "SOBRECOXA MARINADA NA CERVEJA - PCT 900g",  price: "24,90" },
-    { slug: "coracao-espeto",         name: "CORAÇÃO NO ESPETO - 5 UN.",                 price: "24,90" },
-    { slug: "asa-temperada",          name: "ASA TEMPERADA NA LARANJA - 700g",           price: "19,90" },
-    { slug: "coracao-temperado",      name: "CORAÇÃO TEMPERADO - 600g",                  price: "29,90" },
+    { slug: "coracao-espeto",         name: "CORAÇÃO NO ESPETO - 5 UN.",                 price: "29,90" },
+    { slug: "asa-temperada",          name: "ASA TEMPERADA NA LARANJA - 700g",           price: "19,90",  soldOut: true },
+    { slug: "coracao-temperado",      name: "CORAÇÃO TEMPERADO - 600g",                  price: "34,90" },
     { slug: "coxinha-temperada",      name: "COXINHA TEMPERADA CONTATO - 500g",          price: "22,90",  unit: "un" },
   ],
 
@@ -219,7 +220,7 @@ const PRODUCTS = {
       ] } ] } },
 
     { slug: "vinagrete-pimenta",     name: "VINAGRETE DE PIMENTA - 350g",                price: "32,90",   soldOut: true },
-    { slug: "azeite-alma-lusa",      name: "AZEITE EXTRA VIRGEM ALMA LUSA - 500ML",      price: "34,90" },
+    { slug: "azeite-alma-lusa",      name: "AZEITE EXTRA VIRGEM ALMA LUSA - 500ML",      price: "34,90",   soldOut: true },
     { slug: "melado-de-cana",        name: "MELADO DE CANA - 500ML",                     price: "19,90" },
   ],
 
