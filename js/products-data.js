@@ -53,7 +53,7 @@ const PRODUCTS = {
     { slug: "ancho-grill",            name: "ANCHO GRILL",                              price: "72,90", unit: "kg" },
     { slug: "ancho-frical",           name: "ANCHO PREMIUM FRICAL",                     price: "67,90", unit: "kg",   soldOut: true },
     { slug: "contra-file-cara-branca",name: "CONTRA FILÉ CARA BRANCA",                  price: "69,90", unit: "kg",   soldOut: true },
-    { slug: "contra-file-chef",       name: "CONTRA FILÉ CHEF",                         price: "66,90", unit: "kg",   soldOut: true },
+    { slug: "contra-file-chef",       name: "CONTRA FILÉ CHEF",                         price: "66,90", unit: "kg" },
     { slug: "bananinha",              name: "BANANINHA",                                price: "62,90", unit: "kg" },
     { slug: "capa-file-bassi",        name: "CAPA DE FILÉ BASSI",                       price: "53,90", unit: "kg" },
     { slug: "stick-de-costela",       name: "STICK DE COSTELA",                         price: "59,90", unit: "kg",   soldOut: true },
@@ -180,7 +180,7 @@ const PRODUCTS = {
       ] } ] } },
 
     { slug: "salmao-chileno",             name: "SALMÃO CHILENO",             unit: "kg",     price: "94,90", soldOut: true },
-    { slug: "picole-costelinha-queijo",   name: "PICOLÉ DE COSTELINHA C/ QUEIJO - 3 UN.",     price: "21,90", soldOut: true },
+    { slug: "picole-costelinha-queijo",   name: "PICOLÉ DE COSTELINHA C/ QUEIJO - 3 UN.",     price: "21,90" },
     { slug: "camafeu",                    name: "CAMAFEU - CX 10 UN.",                        price: "36,90" },
     { slug: "camarao-espeto",             name: "CAMARÃO NO ESPETO - 7 UN.",                  price: "39,90" },
     { slug: "bolinho-bacalhau",           name: "BOLINHO DE BACALHAU - 15 UN.",               price: "21,90" },
