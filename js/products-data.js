@@ -53,7 +53,7 @@ const PRODUCTS = {
     { slug: "ancho-grill",            name: "ANCHO GRILL",                              price: "72,90", unit: "kg" },
     { slug: "ancho-frical",           name: "ANCHO PREMIUM FRICAL",                     price: "67,90", unit: "kg",   soldOut: true },
     { slug: "contra-file-cara-branca",name: "CONTRA FILÉ CARA BRANCA",                  price: "69,90", unit: "kg",   soldOut: true },
-    { slug: "contra-file-chef",       name: "CONTRA FILÉ CHEF",                         price: "66,90", unit: "kg" },
+    { slug: "contra-file-chef",       name: "CONTRA FILÉ CHEF",                         price: "79,90", unit: "kg" },
     { slug: "bananinha",              name: "BANANINHA",                                price: "62,90", unit: "kg" },
     { slug: "capa-file-bassi",        name: "CAPA DE FILÉ BASSI",                       price: "53,90", unit: "kg" },
     { slug: "stick-de-costela",       name: "STICK DE COSTELA",                         price: "59,90", unit: "kg",   soldOut: true },
