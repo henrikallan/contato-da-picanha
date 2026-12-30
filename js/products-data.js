@@ -25,7 +25,7 @@ const PRODUCTS = {
     { slug: "frical",             name: "PICANHA FRICAL PREMIUM",               origin: "Nacional",   storage: "Resfriada", price: "134,90", unit: "kg",   soldOut: true },
     { slug: "pul",                name: "PICANHA PUL",                          origin: "Nacional",   storage: "Resfriada", price: "119,90", unit: "kg" },
     { slug: "prime",              name: "PICANHA PRIME",                        origin: "Nacional",   storage: "Resfriada", price: "137,90", unit: "kg",   soldOut: true },
-    { slug: "premium",            name: "PICANHA PREMIUM",                      origin: "Nacional",   storage: "Resfriada", price: "137,90", unit: "kg" },
+    { slug: "premium",            name: "PICANHA PREMIUM",                      origin: "Nacional",   storage: "Resfriada", price: "137,90", unit: "kg",   soldOut: true },
     { slug: "chef",               name: "PICANHA CHEF",                         origin: "Nacional",   storage: "Resfriada", price: "129,90", unit: "kg",   soldOut: true },
     { slug: "bonne",              name: "PICANHA BONNE",                        origin: "Nacional",   storage: "Resfriada", price: "139,90", unit: "kg" },
     { slug: "estancia-92",        name: "PICANHA ESTÂNCIA 92",                  origin: "Nacional",   storage: "Resfriada", price: "144,90", unit: "kg" },
@@ -45,7 +45,7 @@ const PRODUCTS = {
     { slug: "gorina",             name: "PICANHA GORINA",                       origin: "Argentina",  storage: "Congelada", price: "139,90", unit: "kg" },
     { slug: "frigolar",           name: "PICANHA FRIGOLAR",                     origin: "Argentina",  storage: "Congelada", price: "139,90", unit: "kg" },
     { slug: "cocarsa",            name: "PICANHA COCARSA",                      origin: "Argentina",  storage: "Congelada", price: "137,90", unit: "kg",   soldOut: true },
-    { slug: "selecao-contato-bdj",name: "PICANHA SELEÇÃO CONTATO - 500g",       origin: "Nacional",   storage: "Congelada", price: "69,90",  unit: "un",   soldOut: true },
+    { slug: "selecao-contato-bdj",name: "PICANHA SELEÇÃO CONTATO - 500g",       origin: "Nacional",   storage: "Congelada", price: "69,90",  unit: "un" },
   ],
 
   bovinos: [
