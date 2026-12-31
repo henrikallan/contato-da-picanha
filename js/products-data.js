@@ -50,7 +50,7 @@ const PRODUCTS = {
 
   bovinos: [
     { slug: "chorizo-estancia-92",    name: "CHORIZO ESTÂNCIA 92",                      price: "82,90", unit: "kg" },
-    { slug: "fraldinha-extra-grill",  name: "FRALDINHA EXTRA GRILL",                    price: "64,90", unit: "kg",   soldOut: true },
+    { slug: "fraldinha-extra-grill",  name: "FRALDINHA EXTRA GRILL",                    price: "67,90", unit: "kg" },
     { slug: "fraldinha-fire",         name: "FRALDINHA FIRE",                           price: "59,90", unit: "kg",   soldOut: true }, 
     { slug: "ancho-grill",            name: "ANCHO GRILL",                              price: "72,90", unit: "kg" },
     { slug: "ancho-frical",           name: "ANCHO PREMIUM FRICAL",                     price: "67,90", unit: "kg",   soldOut: true },
